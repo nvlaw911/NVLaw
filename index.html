@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVLaw — Гильдия Права</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f2e24">
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js');
+        }
+    </script>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #0f2e24;
+            color: #f5f0dc;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .card {
+            border: 2px solid #d4af37;
+            border-radius: 12px;
+            padding: 25px;
+            background: rgba(20,56,45,0.9);
+            box-shadow: 0 0 15px rgba(212,175,55,0.3);
+        }
+        h1 {
+            color: #d4af37;
+            margin-bottom: 5px;
+            font-size: 1.8em;
+        }
+        h2 {
+            color: #f5e7b2;
+            margin: 0 0 20px 0;
+            font-style: italic;
+            font-weight: normal;
+        }
+        .button {
+            display: block;
+            width: 90%;
+            max-width: 300px;
+            margin: 10px auto;
+            padding: 12px;
+            background-color: #d4af37;
+            color: #0f2e24;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .button:hover {
+            background-color: #f5e7b2;
+        }
+        p {
+            margin-top: 20px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚖️ Добро пожаловать в Гильдию Права</h1>
+        <h2>Юрист Норсоян Ваге Камоевич</h2>
+        <a href="tel:+79874519838" class="button">📞 Позвонить</a>
+        <a href="https://wa.me/79874519838" class="button">💬 Написать в WhatsApp</a>
+        <a href="https://yandex.ru/navi/org/gildiya_prava/151848154804" class="button">📍 На Яндекс Карте</a>
+        <p>Банкротство • Взыскание долгов • Семейные и наследственные споры • Арбитраж</p>
+    </div>
+</body>
+</html>
